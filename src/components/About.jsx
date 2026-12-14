@@ -23,8 +23,8 @@ export default function About() {
           {/* Image on Right (50% Equal Balance) */}
           <div className="order-1 lg:order-2 flex items-center justify-center">
             <img
-              src="/images/about-dept.png"
-              alt="2nd International Conference on Sustainable Business Practices"
+              src="/images/about-sob-conference.jpg"
+              alt="School of Business Conference Room - ICSG 2027"
               className="w-full h-[320px] sm:h-[380px] lg:h-[400px] rounded-2xl shadow-md border border-slate-100 object-cover"
             />
           </div>
@@ -76,8 +76,8 @@ export default function About() {
           {/* Image on Right (50% Equal Balance) */}
           <div className="order-1 lg:order-2 flex items-center justify-center">
             <img
-              src="/images/business-lab.jpg"
-              alt="School of Business Academic Computer and Simulation Lab"
+              src="/images/school-of-business.jpg"
+              alt="School of Business Case-Based Classroom and Simulation Lab"
               className="w-full h-[320px] sm:h-[380px] lg:h-[400px] rounded-2xl shadow-md border border-slate-100 object-cover"
             />
           </div>

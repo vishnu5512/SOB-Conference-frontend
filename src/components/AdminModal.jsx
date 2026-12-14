@@ -79,22 +79,20 @@ export default function AdminModal({ isOpen, onClose }) {
         <div className="flex items-center gap-3 my-4">
           <button
             onClick={() => setActiveTab('registrations')}
-            className={`px-4 py-2 rounded-xl text-xs font-semibold flex items-center gap-2 transition-colors ${
-              activeTab === 'registrations'
+            className={`px-4 py-2 rounded-xl text-xs font-semibold flex items-center gap-2 transition-colors ${activeTab === 'registrations'
                 ? 'bg-amber-500 text-slate-950 shadow-md'
                 : 'text-slate-400 hover:text-white bg-slate-950 border border-slate-800'
-            }`}
+              }`}
           >
             <Users className="w-3.5 h-3.5" />
             <span>Registrations ({registrations.length})</span>
           </button>
           <button
             onClick={() => setActiveTab('submissions')}
-            className={`px-4 py-2 rounded-xl text-xs font-semibold flex items-center gap-2 transition-colors ${
-              activeTab === 'submissions'
+            className={`px-4 py-2 rounded-xl text-xs font-semibold flex items-center gap-2 transition-colors ${activeTab === 'submissions'
                 ? 'bg-amber-500 text-slate-950 shadow-md'
                 : 'text-slate-400 hover:text-white bg-slate-950 border border-slate-800'
-            }`}
+              }`}
           >
             <FileText className="w-3.5 h-3.5" />
             <span>Paper Submissions ({submissions.length})</span>

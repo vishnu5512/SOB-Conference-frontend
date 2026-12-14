@@ -30,16 +30,7 @@ export default function Guidelines({ onOpenSubmitModal }) {
               All selected papers will be published in ISBN proceedings.
             </BulletItem>
             <BulletItem className="text-xs sm:text-sm text-slate-700">
-              All papers must be submitted via email to:{' '}
-              <a
-                href="mailto:icsbsob2026@adityauniversity.in"
-                className="text-slate-800 font-semibold hover:underline"
-              >
-                icsbsob2026@adityauniversity.in
-              </a>
-            </BulletItem>
-            <BulletItem className="text-xs sm:text-sm text-slate-700">
-              <strong className="text-slate-900 font-bold">Important Note:</strong> Registration will be completed only after acceptance of the paper by the Review Committee.
+              All papers must be submitted through CMT.
             </BulletItem>
           </ul>
         </div>
@@ -175,7 +166,7 @@ export default function Guidelines({ onOpenSubmitModal }) {
                       {track.title}
                     </td>
                     <td className="py-3 sm:py-4 px-3.5 sm:px-6 text-slate-600 leading-relaxed align-top text-xs sm:text-sm">
-                      {track.topics.join(', ')}
+                      {track.areasCovered || track.topics.join(', ')}
                     </td>
                   </tr>
                 ))}

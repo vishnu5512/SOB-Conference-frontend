@@ -20,6 +20,7 @@ export const conferenceData = {
       id: "track-1",
       number: "1",
       title: "Strategic Management, Ethics & Corporate Governance",
+      areasCovered: "Sustainable Business Strategies and Competitive Advantage in the Global Economy",
       topics: [
         "Sustainable Strategic Planning and Competitive Advantage",
         "Ethical Leadership and Organisational Behaviour in Global Markets",
@@ -30,6 +31,7 @@ export const conferenceData = {
       id: "track-2",
       number: "2",
       title: "Financial Management, Banking & Taxation",
+      areasCovered: "Corporate Governance, Ethical Leadership and Organizational Accountability",
       topics: [
         "Sustainable Investment Analysis and Portfolio Management",
         "Legal Frameworks in Banking and Financial Institutions",
@@ -40,6 +42,7 @@ export const conferenceData = {
       id: "track-3",
       number: "3",
       title: "Marketing Management & Consumer Governance",
+      areasCovered: "Green Finance, Sustainable Investment and Emerging Financial Regulations",
       topics: [
         "Sustainable Marketing Strategies and Brand Management",
         "Consumer Rights, Protection Laws, and Relationship Management",
@@ -50,6 +53,7 @@ export const conferenceData = {
       id: "track-4",
       number: "4",
       title: "Human Resource Management & Labor Frameworks",
+      areasCovered: "Digital Transformation, Artificial Intelligence and Data-Driven Business Decision-Making",
       topics: [
         "Human Capital Governance and Compensation Management",
         "Legal Perspectives on Industrial Relations and Labor Welfare",
@@ -60,6 +64,7 @@ export const conferenceData = {
       id: "track-5",
       number: "5",
       title: "Operations, Logistics & Supply Chain Sustainability",
+      areasCovered: "Sustainable Marketing, Consumer Rights and Responsible Brand Management",
       topics: [
         "Sustainable Operations and Enterprise Resource Planning (ERP)",
         "Green Logistics, Warehousing, and Transportation Infrastructure",
@@ -70,6 +75,7 @@ export const conferenceData = {
       id: "track-6",
       number: "6",
       title: "Business Analytics & Data-Driven Governance",
+      areasCovered: "Human Capital Governance, Workplace Ethics and Future Labour Frameworks",
       topics: [
         "Data Privacy, Ethics, and Governance in Business Analytics",
         "Predictive and Financial Analytics for Decision-Making",
@@ -80,6 +86,7 @@ export const conferenceData = {
       id: "track-7",
       number: "7",
       title: "Digital Marketing & E-Commerce Legalities",
+      areasCovered: "Green Supply Chains, Sustainable Operations and Global Logistics Management",
       topics: [
         "Legal Frameworks for Digital Startups and New Venture Management",
         "Ethical Social Media Marketing and Consumer Analytics",
@@ -90,6 +97,7 @@ export const conferenceData = {
       id: "track-8",
       number: "8",
       title: "Legal & Business Environment",
+      areasCovered: "Legal Frameworks, Regulatory Compliance and the Evolving Business Environment",
       topics: [
         "Regulatory Frameworks for the Global Business Environment",
         "Managerial Economics and Sustainable Economic Policy",
@@ -100,6 +108,7 @@ export const conferenceData = {
       id: "track-9",
       number: "9",
       title: "Entrepreneurship & New-Age Business Models",
+      areasCovered: "Entrepreneurship, Innovation and Sustainable Startup Ecosystems",
       topics: [
         "Sustainable Entrepreneurial Ecosystems and Startup Governance",
         "Legal Structures for New-Age Business Models",
@@ -110,6 +119,7 @@ export const conferenceData = {
       id: "track-10",
       number: "10",
       title: "Managerial Economics, Information Systems & Cognitive Intelligence",
+      areasCovered: "Cognitive Intelligence, Behavioural Economics and Strategic Executive Decision-Making",
       topics: [
         "Economic Analysis for Sustainable Market Policies",
         "Governance, Security, and Integrity of Management Information Systems (MIS)",
