@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUp, Mail, Phone, MapPin } from 'lucide-react';
+import { ArrowUp, Mail, Phone, Lock } from 'lucide-react';
 import { conferenceData } from '../data/conferenceData';
 
 export default function Footer({ onOpenAdminModal }) {
@@ -73,9 +73,10 @@ export default function Footer({ onOpenAdminModal }) {
             <span>•</span>
             <button
               onClick={onOpenAdminModal}
-              className="text-slate-500 hover:text-[#f15a24] underline transition-colors"
+              className="inline-flex items-center gap-1.5 text-slate-300 hover:text-[#f15a24] font-semibold underline transition-colors cursor-pointer"
             >
-              Organizer Portal
+              <Lock className="w-3 h-3 text-[#f15a24]" />
+              <span>Admin Login</span>
             </button>
           </div>
           <button

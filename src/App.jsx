@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -19,8 +19,30 @@ import AdminModal from './components/AdminModal';
 export default function App() {
   const [isSubmitModalOpen, setIsSubmitModalOpen] = useState(false);
   const [isRegisterModalOpen, setIsRegisterModalOpen] = useState(false);
-  const [isAdminModalOpen, setIsAdminModalOpen] = useState(false);
+  const [isAdminModalOpen, setIsAdminModalOpen] = useState(() => {
+    if (typeof window !== 'undefined') {
+      return window.location.pathname === '/admin' || window.location.hash === '#admin';
+    }
+    return false;
+  });
   const [selectedTrack, setSelectedTrack] = useState('');
+
+  useEffect(() => {
+    const handleHashChange = () => {
+      if (window.location.hash === '#admin' || window.location.pathname === '/admin') {
+        setIsAdminModalOpen(true);
+      }
+    };
+    window.addEventListener('hashchange', handleHashChange);
+    return () => window.removeEventListener('hashchange', handleHashChange);
+  }, []);
+
+  const handleCloseAdminModal = () => {
+    setIsAdminModalOpen(false);
+    if (window.location.pathname === '/admin' || window.location.hash === '#admin') {
+      window.history.replaceState(null, '', '/');
+    }
+  };
 
   const handleOpenSubmitModal = (trackName = '') => {
     setSelectedTrack(trackName);
@@ -85,7 +107,7 @@ export default function App() {
 
       <AdminModal
         isOpen={isAdminModalOpen}
-        onClose={() => setIsAdminModalOpen(false)}
+        onClose={handleCloseAdminModal}
       />
     </div>
   );
