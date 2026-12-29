@@ -17,7 +17,7 @@ export default function Guidelines({ onOpenSubmitModal }) {
     <section id="submission-publication" className="py-16 sm:py-20 bg-white text-slate-800">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-9">
 
-        {/* Section Heading & 3 Key Points */}
+        {/* Section Heading & Key Points */}
         <div className="space-y-4">
           <div className="text-center">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#f27238]">
@@ -25,7 +25,7 @@ export default function Guidelines({ onOpenSubmitModal }) {
             </h2>
           </div>
 
-          <ul className="space-y-2.5 text-xs sm:text-sm text-slate-700 leading-relaxed max-w-2xl mx-auto">
+          <ul className="space-y-2.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
             <BulletItem className="text-xs sm:text-sm text-slate-700">
               All selected papers will be published in ISBN proceedings.
             </BulletItem>
@@ -33,6 +33,21 @@ export default function Guidelines({ onOpenSubmitModal }) {
               All papers must be submitted through CMT.
             </BulletItem>
           </ul>
+
+          {/* Acknowledgement (Aligned cleanly with starting order) */}
+          <div className="pt-4 space-y-3">
+            <h3 className="text-xl sm:text-2xl font-bold text-[#f27238]">
+              Acknowledgement
+            </h3>
+            <div className="space-y-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
+              <h4 className="text-lg sm:text-xl font-bold text-slate-900">
+                CMT ACKNOWLEDGEMENT
+              </h4>
+              <p>
+                The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.
+              </p>
+            </div>
+          </div>
         </div>
 
         {/* 1. Author Guidelines */}
@@ -355,23 +370,6 @@ export default function Guidelines({ onOpenSubmitModal }) {
                 <BulletItem>Registration Fee (for 2 authors): ₹2000 / $30</BulletItem>
               </ul>
             </div>
-          </div>
-        </div>
-
-        {/* 7. Acknowledgement Section */}
-        <div className="pt-12 space-y-4">
-          <div className="text-center">
-            <h3 className="text-2xl sm:text-3xl font-bold text-[#f27238]">
-              Acknowledgement
-            </h3>
-          </div>
-          <div className="space-y-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed">
-            <p className="font-bold text-slate-900 tracking-wide">
-              CMT ACKNOWLEDGEMENT:
-            </p>
-            <p>
-              The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.
-            </p>
           </div>
         </div>
 
