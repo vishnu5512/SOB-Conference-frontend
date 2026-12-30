@@ -35,7 +35,7 @@ export default function Guidelines({ onOpenSubmitModal }) {
           </ul>
 
           {/* Acknowledgement (Aligned cleanly with starting order) */}
-          <div className="pt-4 space-y-3">
+          <div id="cmt-acknowledgment" className="pt-4 space-y-3 scroll-mt-24">
             <h3 className="text-xl sm:text-2xl font-bold text-[#f27238]">
               Acknowledgement
             </h3>
