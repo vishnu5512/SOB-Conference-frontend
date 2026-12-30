@@ -292,5 +292,104 @@ export const conferenceData = {
       image: "/images/places/vivekananda.jpg",
       link: "https://www.tripadvisor.in/Attraction_Review-g1584832-d15752714-Reviews-Vivekananda_Park-Kakinada_East_Godavari_District_Andhra_Pradesh.html"
     }
+  ],
+
+  distinguishedSpeakers: [
+    {
+      sn: 1,
+      name: "Dr. Shalini Nagaratnam",
+      designation: "Lecturer (Econometrics and Business Statistics) & Director of Undergraduate Studies",
+      affiliation: "Econometrics and Business Statistics, School of Business, Monash University Malaysia",
+      details: [
+        "Lecturer (Econometrics and Business Statistics)",
+        "Director of Undergraduate Studies",
+        "Econometrics and Business Statistics, School of Business",
+        "Monash University Malaysia",
+        "Building 6, Level 5, Room 79, Jalan Lagoon Selatan, 47500 Bandar Sunway, Selangor Darul Ehsan, Malaysia"
+      ],
+      country: "Malaysia",
+      email: "shalini.nagaratnam@monash.edu"
+    },
+    {
+      sn: 2,
+      name: "Dr. Dinesh Elango",
+      designation: "Associate Dean & Professor",
+      affiliation: "Faculty of Business and Management, American University of Phnom Penh (AUPP), Cambodia",
+      details: [
+        "Associate Dean & Professor",
+        "Faculty of Business and Management",
+        "American University of Phnom Penh (AUPP), Cambodia",
+        "Mobile (TG & WA): +855 98410663 / +91 9994889803",
+        "Phone: +855 23 990 023 | Web: aupp.edu.kh"
+      ],
+      country: "Cambodia",
+      email: "d.elango@aupp.edu.kh"
+    },
+    {
+      sn: 3,
+      name: "Professor Manoj",
+      designation: "Professor of Marketing and Associate Dean (Executive Education)",
+      affiliation: "IIM Indore",
+      details: [
+        "Professor of Marketing and Associate Dean (Executive Education)",
+        "IIM Indore"
+      ],
+      country: "India",
+      email: "manojm@iimidr.ac.in"
+    },
+    {
+      sn: 4,
+      name: "Shijith Kumar P M, PhD, CPIM",
+      designation: "Assistant Professor & Director, Academic Planning",
+      affiliation: "SolBridge International School of Business, Daejeon, South Korea",
+      details: [
+        "Assistant Professor",
+        "Director, Academic Planning",
+        "SolBridge International School of Business",
+        "Daejeon, South Korea",
+        "Phone: +82 10 2364 3609"
+      ],
+      country: "South Korea",
+      email: "shijith.pm@solbridge.ac.kr"
+    },
+    {
+      sn: 5,
+      name: "Prof. (Dr.) Vesselin Popovski",
+      designation: "Professor & Vice Dean and Executive Director",
+      affiliation: "Centre for the Study of United Nations, O.P. Jindal Global University",
+      details: [
+        "Professor & Vice Dean and Executive Director",
+        "Centre for the Study of United Nations",
+        "O.P. Jindal Global University"
+      ],
+      country: "India",
+      email: "vpopovski@jgu.edu.in"
+    },
+    {
+      sn: 6,
+      name: "Professor Marc Lim",
+      designation: "Dean and Professor",
+      affiliation: "Sunway Business School",
+      details: [
+        "Dean and Professor",
+        "Sunway Business School"
+      ],
+      country: "Malaysia",
+      email: "marcl@sunway.edu.my"
+    },
+    {
+      sn: 7,
+      name: "Prof. Ajit Phadnis",
+      designation: "Faculty (Public Policy)",
+      affiliation: "Humanities and Social Sciences Area, IIM Indore",
+      details: [
+        "Faculty (Public Policy)",
+        "Humanities and Social Sciences Area",
+        "IIM Indore",
+        "Tel: +91-731-2439413"
+      ],
+      country: "India",
+      email: "ajitp@iimidr.ac.in"
+    }
   ]
 };

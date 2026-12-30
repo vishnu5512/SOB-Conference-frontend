@@ -40,7 +40,9 @@ export default function Footer({ onOpenAdminModal }) {
               <li><a href="#submission-publication" className="hover:text-[#f15a24] transition-colors">Submissions &amp; Guidelines</a></li>
               <li><a href="#registration-fee" className="hover:text-[#f15a24] transition-colors">Registration &amp; Fees</a></li>
               <li><a href="#registration-dates" className="hover:text-[#f15a24] transition-colors">Important Dates</a></li>
+              <li><a href="#speakers" className="hover:text-[#f15a24] transition-colors">Distinguished Speakers</a></li>
               <li><a href="#Committee" className="hover:text-[#f15a24] transition-colors">Committee</a></li>
+              <li><a href="#cmt-acknowledgment" className="hover:text-[#f15a24] transition-colors">CMT Acknowledgment</a></li>
             </ul>
           </div>
 

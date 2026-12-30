@@ -13,7 +13,6 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // EXACT same 8 nav items as the reference website (Image 1)
   const navLinks = [
     { name: 'HOME', href: '#home' },
     { name: 'CALL FOR PAPERS', href: '#call-for-papers' },
@@ -23,6 +22,7 @@ export default function Navbar() {
     { name: 'COLLABORATORS', href: '#collaborations' },
     { name: 'COMMITTEE', href: '#Committee' },
     { name: 'CONTACT US', href: '#contact-us' },
+    { name: 'CMT ACKNOWLEDGMENT', href: '#cmt-acknowledgment' },
   ];
 
   return (
@@ -32,24 +32,24 @@ export default function Navbar() {
         scrolled ? 'shadow-sm py-1' : 'py-2'
       }`}
     >
-      <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-10">
-        <div className="flex items-center justify-between h-16 sm:h-[70px]">
+      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between h-16 sm:h-[70px] gap-4">
           {/* Official Aditya University Logo on the left */}
           <a href="#home" className="flex items-center shrink-0">
             <img
               src="/images/au-logo.webp"
               alt="Aditya University"
-              className="h-11 sm:h-14 w-auto object-contain"
+              className="h-10 sm:h-12 xl:h-14 w-auto object-contain"
             />
           </a>
 
-          {/* Clean Desktop Navigation on the right - EXACT MATCH TO IMAGE 1 */}
-          <nav className="hidden lg:flex items-center gap-5 xl:gap-8">
+          {/* Clean Desktop Navigation on the right */}
+          <nav className="hidden lg:flex items-center gap-3 xl:gap-5 2xl:gap-7">
             {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
-                className="text-[#3c4858] hover:text-[#f15a24] text-[12px] xl:text-[13px] font-bold tracking-wider uppercase whitespace-nowrap transition-colors duration-150"
+                className="text-[#3c4858] hover:text-[#f15a24] text-[10.5px] xl:text-[12px] 2xl:text-[12.5px] font-bold tracking-wide xl:tracking-wider uppercase whitespace-nowrap transition-colors duration-150"
               >
                 {link.name}
               </a>

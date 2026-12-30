@@ -5,6 +5,7 @@ import About from './components/About';
 import Tracks from './components/Tracks';
 import Guidelines from './components/Guidelines';
 import Dates from './components/Dates';
+import Speakers from './components/Speakers';
 import Registration from './components/Registration';
 import Partners from './components/Partners';
 import Committee from './components/Committee';
@@ -73,6 +74,9 @@ export default function App() {
 
         {/* 11. Registration Dates */}
         <Dates />
+
+        {/* Distinguished Speakers */}
+        <Speakers />
 
         {/* 12. Collaborators & Partners */}
         <Partners />
