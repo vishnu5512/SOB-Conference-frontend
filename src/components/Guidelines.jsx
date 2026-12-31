@@ -57,7 +57,7 @@ export default function Guidelines({ onOpenSubmitModal }) {
           </h3>
           <ul className="space-y-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed">
             <BulletItem>Authors should submit Full papers, not just an Abstract.</BulletItem>
-            <BulletItem>Papers must be submitted by email to icsbsob2026@adityauniversity.in.</BulletItem>
+            <BulletItem>Papers need to be submitted through CMT.</BulletItem>
             <BulletItem>Paper Formatting and Margins: Please carefully follow the template for specifications.</BulletItem>
             <BulletItem>No page numbers please. The same will be inserted during proceedings.</BulletItem>
             <BulletItem>Restrict the Similarity Index below 10%.</BulletItem>
@@ -78,13 +78,7 @@ export default function Guidelines({ onOpenSubmitModal }) {
               <span className="text-[#f59e0b] font-semibold">Paper Format</span>
             </p>
             <p className="text-xs sm:text-sm text-slate-600">
-              Following documents are required through mail on{' '}
-              <a
-                href="mailto:icsbsob2026@adityauniversity.in"
-                className="text-slate-800 font-normal hover:underline"
-              >
-                icsbsob2026@adityauniversity.in
-              </a>
+              Following documents are required through CMT.
             </p>
           </div>
 
@@ -115,13 +109,7 @@ export default function Guidelines({ onOpenSubmitModal }) {
             How To Submit
           </h3>
           <p className="text-xs sm:text-sm text-slate-700 font-medium">
-            Papers must be submitted by email to{' '}
-            <a
-              href="mailto:icsbsob2026@adityauniversity.in"
-              className="text-[#f27238] font-bold hover:underline"
-            >
-              icsbsob2026@adityauniversity.in
-            </a>
+            Papers need to be submitted through CMT.
           </p>
 
           {/* QR Code / Scanner Placeholder Card */}
@@ -138,10 +126,8 @@ export default function Guidelines({ onOpenSubmitModal }) {
               </div>
             </div>
 
-            <p className="mt-3 text-xs sm:text-sm font-medium text-blue-600 hover:underline">
-              <a href="mailto:icsbsob2026@adityauniversity.in">
-                icsbsob2026@adityauniversity.in
-              </a>
+            <p className="mt-3 text-xs sm:text-sm font-medium text-slate-700">
+              Submit through CMT
             </p>
           </div>
         </div>
